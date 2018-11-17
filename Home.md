@@ -38,7 +38,8 @@ TensorFlowを使った自己運転MarioKart
 ```
 ![](https://github.com/kevinhughes27/TensorKart/raw/master/screenshots/record_setup.png?raw=true)  
 注意事項
-> 減速を避けるために、録画中にGUIの更新が停止します。   サンプルをダブルチェックしてください。  
+> 減速を避けるために、録画中にGUIの更新が停止します。   サンプルをダブルチェックしてくだ
+さい。  
 > スクリーンショットがデスクトップであることがあります。 data.csvファイルから適切な行を削除します。  
 ## Viewing Samplespython 
 サンプルの表示には、samples/luigi_raceway の python utils.pyを実行する。
